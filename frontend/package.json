@@ -1,0 +1,1 @@
+{"name":"ai-account-manager","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vue-tsc --noEmit && vite build"},"dependencies":{"vue":"^3.5.13","element-plus":"^2.9.7","echarts":"^5.6.0"},"devDependencies":{"vite":"^6.1.0","typescript":"^5.7.3","vue-tsc":"^2.2.8","@vitejs/plugin-vue":"^5.2.1"}}
